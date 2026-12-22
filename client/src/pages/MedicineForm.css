@@ -1,0 +1,110 @@
+
+.medicine-form-page {
+  min-height: 100vh;
+  background: #f0f8f8;
+  padding: 40px 20px;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.medicine-form-heading {
+  max-width: 900px;
+  margin: 0 auto 25px;
+}
+
+.medicine-form-heading h1 {
+  color: #159c91;
+  font-size: 32px;
+  margin-bottom: 8px;
+}
+
+.medicine-form-heading p {
+  color: #64748b;
+  font-size: 16px;
+}
+
+.medicine-form {
+  max-width: 900px;
+  margin: auto;
+  padding: 35px;
+  background: white;
+  border-radius: 18px;
+  box-shadow: 0 8px 30px rgba(20, 80, 80, 0.12);
+}
+
+.form-section-title {
+  color: #159c91;
+  margin-bottom: 25px;
+  border-bottom: 1px solid #e2eeee;
+  padding-bottom: 15px;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 25px;
+  margin-bottom: 20px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  font-weight: 600;
+  color: #334155;
+  margin-bottom: 8px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 13px 15px;
+  border: 1px solid #cbdede;
+  border-radius: 9px;
+  background: #fbffff;
+  font-size: 15px;
+  outline: none;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  border-color: #159c91;
+  box-shadow: 0 0 0 3px rgba(21, 156, 145, 0.12);
+}
+
+.form-group textarea {
+  resize: vertical;
+}
+
+.save-medicine-btn {
+  width: 100%;
+  padding: 15px;
+  background: #159c91;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 17px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.save-medicine-btn:hover {
+  background: #107f77;
+}
+
+@media (max-width: 600px) {
+  .form-row {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  .medicine-form {
+    padding: 22px;
+  }
+}
